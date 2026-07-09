@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Screen Recorder Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🎥 Screen Recorder Pro</h1>
+
+        <p class="subtitle">
+            Record your screen with one click and download instantly.
+        </p>
+
+        <div class="status">
+            <span class="dot"></span>
+            <span id="statusText">Ready</span>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn">START</button>
+            <button id="pauseBtn" disabled>PAUSE</button>
+            <button id="stopBtn" disabled>STOP</button>
+            <button id="downloadBtn">DOWNLOAD</button>
+        </div>
+
+        <video id="preview" controls></video>
+
+        <div class="footer">
+            Built with HTML, CSS & JavaScript
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
